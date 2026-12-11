@@ -1,1 +1,23 @@
-PLACEHOLDER_INDEX
+[
+  {
+    "title": "Claude AI + HappyWan Did All the Marketing for My Clothing Brand",
+    "url": "https://www.youtube.com/watch?v=YnBVXy-RTaQ",
+    "folder": "claude-ai-happywan-did-all-the-marketing-for-my-clothing-brand",
+    "published": "2026-12-11",
+    "skill_page": "https://higgsfield.ai/ab/ondjdz"
+  },
+  {
+    "title": "I Tested the Craziest Use Cases for Nano Banana 3 (Insane Results!)",
+    "url": "https://www.youtube.com/watch?v=Lu8XtPFV2gw",
+    "folder": "i-tested-the-craziest-use-cases-for-nano-banana-3-insane-results",
+    "published": "2026-12-10",
+    "skill_page": "https://higgsfield.ai/ab/dvzide"
+  },
+  {
+    "title": "This Cheap AI Model Generates 45 Seconds in One Take (HappyWan)",
+    "url": "https://www.youtube.com/watch?v=u5Yb-ekL3hw",
+    "folder": "this-cheap-ai-model-generates-45-seconds-in-one-take-happywan",
+    "published": "2026-12-08",
+    "skill_page": "https://higgsfield.ai/ab/ymbvnl"
+  }
+]
